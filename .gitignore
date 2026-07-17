@@ -1,0 +1,8 @@
+# Large raw point-cloud data stays local/on the server, not in Git.
+dataset/*
+!dataset/.gitkeep
+
+# Training artefacts
+outputs/
+__pycache__/
+**/__pycache__/
